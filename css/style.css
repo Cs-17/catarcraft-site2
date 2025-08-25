@@ -1,0 +1,59 @@
+/* Custom styles to extend Tailwind */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0a192f; /* Navy Blue */
+    color: #f7fafc; /* Off-white */
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+.gold-text {
+    color: #e6b800; /* Gold */
+}
+.gold-bg {
+    background-color: #e6b800; /* Gold */
+}
+.navy-bg {
+    background-color: #0a192f; /* Navy Blue */
+}
+
+/* Ensures images/videos in tiles are cropped, not stretched */
+.gallery-media {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* NEW: Styles for the logo in the footer */
+.footer-logo {
+    height: 14rem; /* 40px, adjust as needed */
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+.footer-logo:hover {
+    opacity: 1;
+}
+
+/* Simple fade-in animation for page loads */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+    animation: fadeIn 0.8s ease-in-out forwards;
+}
+
+/* Styles for the gallery modal */
+#gallery-modal {
+    transition: opacity 0.3s ease;
+}
+#gallery-modal .modal-content {
+    transition: transform 0.3s ease;
+    transform: scale(0.95);
+}
+#gallery-modal.flex {
+    opacity: 1;
+}
+#gallery-modal.flex .modal-content {
+    transform: scale(1);
+}
